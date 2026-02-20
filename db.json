@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "69bc",
+      "name": "Mortadha",
+      "email": "mortadha@gmail.com",
+      "password": "1234"
+    }
+  ],
+  "activities": [
+    {
+      "id": "625f",
+      "title": "",
+      "userId": "69bc"
+    },
+    {
+      "id": "bd9e",
+      "title": "",
+      "userId": "69bc"
+    }
+  ]
+}
